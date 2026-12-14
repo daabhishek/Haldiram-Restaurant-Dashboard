@@ -120,7 +120,7 @@ The report includes:
   <img src="screenshots/HR_dashboard_01.jpg" alt="Main Dashboard" width="95%"/>
 </p>
 
-### 🥇 Top Items by Sales Revenue
+### 🥇 Top States by Sales Revenue
 <p align="center">
   <img src="screenshots/HR_dashboard_02.jpg" alt="Top Items by Sales Revenue" width="95%"/>
 </p>
