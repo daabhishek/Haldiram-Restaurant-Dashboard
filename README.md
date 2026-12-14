@@ -86,17 +86,14 @@ Raw Data (Excel) → Power Query Cleaning → Cleaned Data → Data Modeling →
 - **Records:** ~30.7K orders
 - **Key columns:** Order ID, Date, Item Name, Category, Ordering Channel, Quantity, Price, Revenue, Order Status
 
-> ✏️ Edit the key columns above to match your actual column names.
-
 ---
 
 ## 📊 Key KPIs
 
-> ✏️ Verify these against your dashboard before publishing.
 
 | 💰 Total Revenue | 🧾 Total Orders | 🛒 Avg. Order Value | ✅ Fulfillment Rate |
 |:---:|:---:|:---:|:---:|
-| **6.93M** | **30.7K** | **247.28** | **93.97%** |
+| **6.93M** | **30.7K** | **247.26** | **93.81%** |
 
 ---
 
@@ -159,13 +156,12 @@ The dashboard responds to slicers and cross-filters. Every KPI and chart updates
 
 ## 💡 Key Insights
 
-> ✏️ Replace these with your real findings from the dashboard.
 
-- 🥇 **[Item name]** is the top revenue-generating item, contributing **[X%]** of total sales
-- 📅 Revenue peaks in **[month]** and dips in **[month]**
-- 🛵 **[Channel name]** is the strongest ordering channel with **[X%]** of revenue
-- 🍛 **[Category name]** is the highest-earning menu category
-- ✅ Order fulfillment stands at about **94%**, leaving room to reduce cancelled or failed orders
+- 🥇 **Dal Makhani & Naan Combo** is the top revenue-generating item, contributing **8.93% (₹6.19L)** of total sales
+- 📅 Revenue peaks in **March (₹6.40L)** and dips in **November (₹5.18L)**
+- 🛵 **Zomato** is the strongest ordering channel with **35.74% (₹24.78L)** of revenue
+- 🍛 **Thali & Combos** is the highest-earning menu category,generating **43.91% (₹30.45L)** of total sales
+- ✅ Order fulfillment stands at about **93.81%**, leaving room to reduce cancelled **(2.76%)** and returned **(3.42%)** orders
 
 ---
 
@@ -223,7 +219,7 @@ Haldiram-Restaurant-Dashboard/
 ## 👤 Author
 
 **Abhishek Dwivedi**
-Aspiring Data Analyst
+ (Aspiring Data Analyst)
 
 📧 [abhidwwork@gmail.com](mailto:abhidwwork@gmail.com)
 💼 [LinkedIn](https://www.linkedin.com/in/daabhishek/)
