@@ -221,14 +221,9 @@ Haldiram-Restaurant-Dashboard/
 **Abhishek Dwivedi**
  (Aspiring Data Analyst)
 
-<div align="center">
-
 📧 [abhidwwork@gmail.com](mailto:abhidwwork@gmail.com)
 💼 [LinkedIn](https://www.linkedin.com/in/daabhishek/)
 🐙 [GitHub](https://github.com/daabhishek)
-
-</div>
-
 ---
 
 <div align="center">
